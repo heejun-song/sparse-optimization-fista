@@ -16,10 +16,6 @@ $$
 +\lambda\lVert x \rVert_1,
 $$
 
-$$
-\mathbb{R}
-$$
-
 where:
 
 - $A$ is a given measurement matrix.
