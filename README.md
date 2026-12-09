@@ -16,7 +16,9 @@ $$
 +\lambda\lVert x \rVert_1,
 $$
 
-$$ x \in \mathbb{R}^n $$
+$$
+\mathbb{R}, \mathbb{Z}, \mathbb{Q}, \mathbb{N}
+$$
 
 where:
 
