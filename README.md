@@ -12,8 +12,8 @@ We consider the following optimization problem:
 
 $$
 \min_{x \in \mathbb{R}^n}
-\frac{1}{2}\|Ax-b\|_2^2
-+\lambda\|x\|_1,
+\frac{1}{2}\lVert Ax-b \rVert_2^2
++\lambda\lVert x \rVert_1,
 $$
 
 where:
