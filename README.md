@@ -17,7 +17,7 @@ $$
 $$
 
 $$
-\Bbb{R}
+\mathbb{R}
 $$
 
 where:
