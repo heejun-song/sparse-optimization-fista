@@ -10,18 +10,18 @@ We aim to develop and analyze proximal gradient methods, including the Iterative
 
 We consider the following optimization problem:
 
-\[
+$$
 \min_{x \in \mathbb{R}^n}
 \frac{1}{2}\|Ax-b\|_2^2
 +\lambda\|x\|_1,
-\]
+$$
 
 where:
 
-- \(A\) is a given measurement matrix.
-- \(b\) is an observed data vector.
-- \(x\) is the unknown coefficient vector.
-- \(\lambda > 0\) controls the sparsity of the solution.
+- $A$ is a given measurement matrix.
+- $b$ is an observed data vector.
+- $x$ is the unknown coefficient vector.
+- $\lambda > 0$ controls the sparsity of the solution.
 
 ## Objectives
 
