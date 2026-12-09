@@ -17,7 +17,7 @@ $$
 $$
 
 $$
-\mathbb{R}, \mathbb{Z}, \mathbb{Q}, \mathbb{N}
+\Bbb{R}
 $$
 
 where:
