@@ -16,6 +16,8 @@ $$
 +\lambda\lVert x \rVert_1,
 $$
 
+$$ x \in \mathbb{R}^n $$
+
 where:
 
 - $A$ is a given measurement matrix.
